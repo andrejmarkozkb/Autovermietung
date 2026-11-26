@@ -1,6 +1,6 @@
 package org.example;
 
 public interface Versicherbar {
-    public double berecheVersicherungsPraemie();
+    public double berechneVersicherungsPraemie();
 
 }

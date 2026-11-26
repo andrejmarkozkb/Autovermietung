@@ -1,6 +1,6 @@
 package org.example;
 
-public abstract class Fahrzeug {
+public abstract class Fahrzeug implements Versicherbar {
     boolean rentStatus;
     final String kennzeichen;
     final String name;

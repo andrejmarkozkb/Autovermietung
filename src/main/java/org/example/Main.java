@@ -11,6 +11,7 @@ public class Main {
         autovermietung.fahrzeugHinzufuegen(new AutoKlein(true, "testk222", "testk1"));
         autovermietung.fahrzeugHinzufuegen(new AutoGross(true, "testrsg", "testk"));
         autovermietung.fahrzeugHinzufuegen(new AutoKlein(false, "testk123", "testk123"));
+        autovermietung.alleFahrzeuge.getFirst().berechneMietPreisProTag();
 
         Scanner scanner = new Scanner(System.in);
         boolean weiter = true;

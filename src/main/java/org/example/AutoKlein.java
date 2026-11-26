@@ -1,6 +1,6 @@
 package org.example;
 
-public class AutoKlein extends Fahrzeug implements Versicherbar {
+public class AutoKlein extends Fahrzeug {
     private final int seats = 4;
 
     public AutoKlein(boolean rentStatus, String kennzeichen, String name) {
@@ -39,7 +39,7 @@ public class AutoKlein extends Fahrzeug implements Versicherbar {
     }
 
     @Override
-    public double berecheVersicherungsPraemie() {
+    public double berechneVersicherungsPraemie() {
         return 200 + getSeats() * 0.05;
     }
 }

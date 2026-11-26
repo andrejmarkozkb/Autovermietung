@@ -10,8 +10,8 @@ class AutovermietungTest {
 
     @BeforeEach
     void test() {
-        autovermietung.fahrzeugHinzufuegen(new AutoKlein(true, "uwehf", "heufh"));
-        autovermietung.fahrzeugHinzufuegen(new AutoGross(false, "uwehf", "heufh"));
+        autovermietung.fahrzeugHinzufuegen(new AutoKlein(true, "test1", "test1"));
+        autovermietung.fahrzeugHinzufuegen(new AutoGross(false, "test2", "test2"));
     }
 
     @Test
@@ -29,9 +29,15 @@ class AutovermietungTest {
 
     @Test
     void sucheNachKennzeichen() {
+        assertEquals(autovermietung.alleFahrzeuge.getFirst(), autovermietung.sucheNachKennzeichen("test1"));
+        assertEquals(autovermietung.alleFahrzeuge.getLast(), autovermietung.sucheNachKennzeichen("test2"));
+
     }
 
     @Test
     void toggleRent() {
+        autovermietung.setIndex(0);
+        autovermietung.toggleRent();
+        assertFalse(autovermietung.alleFahrzeuge.getFirst().isRentStatus());
     }
 }
