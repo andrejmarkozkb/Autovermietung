@@ -1,18 +1,20 @@
 package org.example;
 
 public abstract class Fahrzeug {
-    private int seats;
-    private boolean rentStatus;
-    private String brand;
-    private int maxSpeed;
-    private int basePrice = 30;
+    boolean rentStatus;
+    final String kennzeichen;
+    final String name;
 
     abstract int berechneMietPreisProTag();
 
-    public Fahrzeug(int seats, boolean rentStatus, String brand, int maxSpeed, int basePrice) {
-        this.seats = seats;
+    public Fahrzeug(boolean rentStatus, String kennzeichen, String name) {
         this.rentStatus = rentStatus;
-        this.brand = brand;
-        this.maxSpeed = maxSpeed;
+        this.kennzeichen = kennzeichen;
+        this.name = name;
     }
+    abstract boolean isRentStatus();
+    abstract void setRentStatus(boolean rentStatus);
+    abstract String getKennzeichen();
+    abstract String getName();
+    abstract int getSeats();
 }
