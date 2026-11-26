@@ -7,10 +7,10 @@ import java.util.Scanner;
 public class Main {
     static void main() {
         Autovermietung autovermietung = new Autovermietung();
-        autovermietung.fahrzeugHinzufuegen(new AutoGross(false, "testk", "testk"));
-        autovermietung.fahrzeugHinzufuegen(new AutoKlein(true, "testk222", "testk1"));
-        autovermietung.fahrzeugHinzufuegen(new AutoGross(true, "testrsg", "testk"));
-        autovermietung.fahrzeugHinzufuegen(new AutoKlein(false, "testk123", "testk123"));
+        autovermietung.fahrzeugHinzufuegen(new AutoGross(false, "12345H", "Audi"));
+        autovermietung.fahrzeugHinzufuegen(new AutoKlein(true, "JSK2S98", "BMW"));
+        autovermietung.fahrzeugHinzufuegen(new AutoGross(true, "WU819IS", "Volkswagen"));
+        autovermietung.fahrzeugHinzufuegen(new AutoKlein(false, "PO429SN", "Toyota"));
         autovermietung.alleFahrzeuge.getFirst().berechneMietPreisProTag();
 
         Scanner scanner = new Scanner(System.in);

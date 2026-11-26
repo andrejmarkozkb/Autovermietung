@@ -25,8 +25,10 @@ public class Autovermietung {
             String kennzeichen = current.getKennzeichen();
             int seats = current.getSeats();
             boolean rentStatus = current.isRentStatus();
+            double preis = current.berechneMietPreisProTag();
+            double praemie = current.berechneVersicherungsPraemie();
 
-            System.out.printf("%s. Name: %-20s Kennzeichen: %-20s Sitzplätze: %-8s Remt Status %-10s\n", i + 1, name, kennzeichen, seats, rentStatus);
+            System.out.printf("%s. Name: %-15s Kennzeichen: %-15s Sitzplätze: %-8s Tagesmietpreis: %.2f %-12s Versicherungsprämie: %.2f %-12s Rent Status: %-12s\n", i + 1, name, kennzeichen, seats, preis, "Fr.", praemie, "Fr.", rentStatus);
 
         }
 
